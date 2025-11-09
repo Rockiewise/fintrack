@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinTrack - Budget Planning</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/nav.js" defer></script>
+</head>
+<body class="bg-gray-50">
+    <div class="flex h-screen">
+        <!-- Sidebar -->
+        <div class="w-64 bg-white shadow-lg">
+            <div class="p-4">
+                <h1 class="text-2xl font-bold text-indigo-600">FinTrack</h1>
+            </div>
+            <!-- Include the same navigation as dashboard.html -->
+            <nav class="mt-4">
+                <!-- ...existing navigation code... -->
+            </nav>
+        </div>
+
+        <!-- Main Content -->
+        <div class="flex-1 overflow-auto">
+            <header class="bg-white shadow-sm">
+                <div class="flex justify-between items-center px-8 py-4">
+                    <h2 class="text-xl font-semibold">Budget Planning</h2>
+                </div>
+            </header>
+
+            <main class="p-8">
+                <!-- Budget Overview -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-white rounded-lg shadow p-6">
+                        <h3 class="text-lg font-semibold mb-4">Monthly Budget</h3>
+                        <div class="text-3xl font-bold text-indigo-600">$3,500</div>
+                        <p class="text-gray-600 mt-2">Total Budget for November</p>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow p-6">
+                        <h3 class="text-lg font-semibold mb-4">Spent So Far</h3>
+                        <div class="text-3xl font-bold text-red-600">$2,150</div>
+                        <p class="text-gray-600 mt-2">61% of budget used</p>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow p-6">
+                        <h3 class="text-lg font-semibold mb-4">Remaining</h3>
+                        <div class="text-3xl font-bold text-green-600">$1,350</div>
+                        <p class="text-gray-600 mt-2">39% of budget remaining</p>
+                    </div>
+                </div>
+
+                <!-- Budget Categories -->
+                <div class="bg-white rounded-lg shadow p-6 mb-8">
+                    <h3 class="text-lg font-semibold mb-4">Budget Categories</h3>
+                    <div class="space-y-4">
+                        <!-- Category items -->
+                        <div class="border-b pb-4">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium">Housing</span>
+                                <span>$1,200 / $1,200</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                <div class="bg-indigo-600 h-2.5 rounded-full" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <!-- Add more categories as needed -->
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinTrack - Savings Goals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/nav.js" defer></script>
+</head>
+<body class="bg-gray-50">
+    <div class="flex h-screen">
+        <!-- Sidebar (same as dashboard.html) -->
+        <div class="w-64 bg-white shadow-lg">
+            <!-- ...existing sidebar code... -->
+        </div>
+
+        <!-- Main Content -->
+        <div class="flex-1 overflow-auto">
+            <header class="bg-white shadow-sm">
+                <div class="flex justify-between items-center px-8 py-4">
+                    <h2 class="text-xl font-semibold">Savings Goals</h2>
+                    <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700">
+                        Add New Goal
+                    </button>
+                </div>
+            </header>
+
+            <main class="p-8">
+                <!-- Savings Overview -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+                    <!-- Emergency Fund -->
+                    <div class="bg-white rounded-lg shadow p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-lg font-semibold">Emergency Fund</h3>
+                            <i class="fas fa-shield-alt text-indigo-600"></i>
+                        </div>
+                        <div class="mb-4">
+                            <div class="text-2xl font-bold">$5,000 / $10,000</div>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5 mt-2">
+                                <div class="bg-indigo-600 h-2.5 rounded-full" style="width: 50%"></div>
+                            </div>
+                        </div>
+                        <p class="text-gray-600">50% of goal reached</p>
+                    </div>
+
+                    <!-- Vacation Fund -->
+                    <div class="bg-white rounded-lg shadow p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-lg font-semibold">Vacation Fund</h3>
+                            <i class="fas fa-plane text-indigo-600"></i>
+                        </div>
+                        <div class="mb-4">
+                            <div class="text-2xl font-bold">$2,000 / $5,000</div>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5 mt-2">
+                                <div class="bg-indigo-600 h-2.5 rounded-full" style="width: 40%"></div>
+                            </div>
+                        </div>
+                        <p class="text-gray-600">40% of goal reached</p>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
